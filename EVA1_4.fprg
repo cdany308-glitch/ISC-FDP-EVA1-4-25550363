@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EVA1_4"/>
+        <attribute name="authors" value="acer"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-27 03:38:29 p. m."/>
+        <attribute name="created" value="YWNlcjtEQU5ZU0FOOzIwMjUtMDgtMjc7MDM6MzQ6MzIgcC4gbS47MjQxMA=="/>
+        <attribute name="edited" value="YWNlcjtEQU5ZU0FOOzIwMjUtMDgtMjc7MDM6Mzg6MjkgcC4gbS47MTsyNTI4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;EMPLEO&quot;" newline="True"/>
+            <output expression="&quot;OPERADOR DE PRODUCCION&quot;" newline="False"/>
+            <output expression="&quot;SALARIO&quot;" newline="True"/>
+            <output expression="&quot;1500&quot;" newline="False"/>
+            <output expression="&quot;HORAS ALA SEMANA&quot;" newline="True"/>
+            <output expression="&quot;10000&quot;" newline="False"/>
+            <output expression="&quot;(REQUIERE INGLES)&quot;" newline="True"/>
+            <output expression="&quot;NO&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
